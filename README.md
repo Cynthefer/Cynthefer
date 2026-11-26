@@ -1,1 +1,1 @@
-![GitHub language count](https://img.shields.io/github/languages/count/cynthefer/STAT_TOKEN)
+![GitHub language count](https://img.shields.io/github/languages/count/cynthefer/STATS_TOKEN)
