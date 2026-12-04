@@ -1,3 +1,3 @@
-![Top Langs](https://github-readme-stats-delta-three-le6wjyo960.vercel.app/api/top-langs/?username=cynthefer&layout=compact
+![Top Langs](https://github-readme-stats-delta-three-le6wjyo960.vercel.app/api/top-langs/?username=cynthefer
 
-<!--&count_private=true)-->
+<!--&layout=compact&count_private=true)-->
